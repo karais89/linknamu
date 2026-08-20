@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="기본 프로필 이미지">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="100" fill="url(#bg)" />
+  <circle cx="100" cy="82" r="34" fill="#ffffff" fill-opacity="0.9" />
+  <path
+    d="M40 176c8-38 40-58 60-58s52 20 60 58c-17 14-38 22-60 22s-43-8-60-22z"
+    fill="#ffffff"
+    fill-opacity="0.9"
+  />
+</svg>
