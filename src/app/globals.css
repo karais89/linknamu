@@ -3,24 +3,34 @@
 @tailwind utilities;
 
 :root {
-  --background: #f7f7f8;
-  --foreground: #171717;
+  --background: #fff8f1;
+  --foreground: #2b2420;
+  --muted-foreground: #8a7c6f;
+  --gradient-from: #fffaf4;
+  --gradient-via: #fff1e0;
+  --gradient-to: #ffe1c4;
 }
 
 .dark {
-  --background: #0a0a0a;
-  --foreground: #ededed;
+  --background: #161310;
+  --foreground: #f3ebe1;
+  --muted-foreground: #a89c8f;
+  --gradient-from: #1a1611;
+  --gradient-via: #1e1913;
+  --gradient-to: #241c15;
 }
 
 body {
   color: var(--foreground);
-  background: var(--background);
+  background: linear-gradient(160deg, var(--gradient-from) 0%, var(--gradient-via) 45%, var(--gradient-to) 100%);
+  background-attachment: fixed;
+  min-height: 100dvh;
   font-family:
+    "Pretendard Variable",
+    Pretendard,
     -apple-system,
     BlinkMacSystemFont,
     "Apple SD Gothic Neo",
-    "Pretendard Variable",
-    Pretendard,
     "Noto Sans KR",
     "Malgun Gothic",
     system-ui,

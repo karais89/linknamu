@@ -20,7 +20,7 @@ export default function LinkCard({ link }: { link: LinkItem }) {
       target="_blank"
       rel="noopener noreferrer"
       onClick={handleClick}
-      className="relative flex w-full items-center justify-center rounded-xl border border-black/10 bg-white px-5 py-4 text-base font-medium text-foreground shadow-sm transition-transform duration-150 hover:-translate-y-0.5 hover:shadow-md active:translate-y-0 dark:border-white/10 dark:bg-neutral-900"
+      className="relative flex w-full items-center justify-center rounded-2xl border border-white/60 bg-white/50 px-5 py-4 text-[15px] font-medium text-foreground shadow-[0_4px_20px_-4px_rgba(194,120,58,0.12)] backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:bg-white/70 hover:shadow-[0_8px_26px_-6px_rgba(194,120,58,0.2)] active:translate-y-0 active:scale-[0.99] dark:border-white/10 dark:bg-white/[0.06] dark:shadow-black/20 dark:hover:bg-white/[0.1]"
     >
       {link.icon ? (
         <span aria-hidden className="absolute left-5 text-lg">
