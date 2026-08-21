@@ -2,8 +2,18 @@
 
 import type { LinkItem } from "@/types";
 
-export default function LinkCard({ link }: { link: LinkItem }) {
+interface LinkCardProps {
+  link: LinkItem;
+  /** 이 링크의 현재 클릭 수. 아직 조회되지 않았다면 0. */
+  count: number;
+  /** 클릭 시 상위 컴포넌트에 알려 화면의 클릭 수를 즉시 갱신할 수 있도록 함. */
+  onLinkClick?: (linkId: string) => void;
+}
+
+export default function LinkCard({ link, count, onLinkClick }: LinkCardProps) {
   const handleClick = () => {
+    onLinkClick?.(link.id);
+
     // 클릭 집계는 실패해도 사용자의 링크 이동을 막지 않도록 fire-and-forget으로 처리.
     // keepalive를 사용해 페이지 이동 중에도 요청이 끊기지 않도록 함.
     fetch("/api/click", {
@@ -28,6 +38,9 @@ export default function LinkCard({ link }: { link: LinkItem }) {
         </span>
       ) : null}
       <span>{link.label}</span>
+      <span className="absolute right-5 text-xs font-normal tabular-nums text-foreground/50">
+        {count}회
+      </span>
     </a>
   );
 }
